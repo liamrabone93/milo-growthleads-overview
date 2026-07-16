@@ -201,6 +201,9 @@ table.cmp{width:100%;border-collapse:collapse;font-size:.83rem}
 #cta p{font-size:1rem;color:rgba(255,255,255,.9);max-width:520px;margin:0 auto 34px;line-height:1.7}
 .cta-btn{display:inline-block;background:#fff;color:var(--teal-deep);border:none;border-radius:999px;padding:15px 38px;font-size:1rem;font-weight:700;font-family:'Poppins';cursor:pointer;text-decoration:none;transition:transform .18s,box-shadow .18s;box-shadow:0 12px 28px rgba(0,0,0,.18)}
 .cta-btn:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(0,0,0,.24)}
+.cta-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.cta-btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.6);box-shadow:none}
+.cta-btn.ghost:hover{background:rgba(255,255,255,.12);border-color:#fff;box-shadow:none}
 .contact-line{margin-top:30px;font-size:.85rem;color:rgba(255,255,255,.78)}
 .contact-line a{color:#fff;font-weight:700;text-decoration:none}
 .footer-mark{margin-top:8px;font-size:.72rem;color:rgba(255,255,255,.6)}
@@ -483,8 +486,11 @@ table.cmp{width:100%;border-collapse:collapse;font-size:.83rem}
       <div class="demo-step"><div class="n">4</div><div><h5>Ask away</h5><p>Enter queries relevant to your role and tools, and let it take you on the user journey.</p></div></div>
     </div>
     <p class="demo-note">No sign-up, no data capture. Interact with it as if it were your own data.</p>
-    <a href="https://app.milo.ai/demo" target="_blank" rel="noopener" class="cta-btn">Open your Milo demo →</a>
-    <p class="contact-line">Questions? · <a href="mailto:liam@milo.ai">liam@milo.ai</a> · <a href="https://trust.milo.ai/">trust.milo.ai</a></p>
+    <div class="cta-actions">
+      <a href="https://app.milo.ai/demo" target="_blank" rel="noopener" class="cta-btn">Open your Milo demo →</a>
+      <a href="https://trust.milo.ai/" target="_blank" rel="noopener" class="cta-btn ghost">🔒 Visit our Trust Centre →</a>
+    </div>
+    <p class="contact-line">Questions? · <a href="mailto:liam@milo.ai">liam@milo.ai</a></p>
     <p class="footer-mark">Milo is an Autonomous Minds product · Prepared for Growth Leads · SOC 2 · ISO 27001 · GDPR</p>
   </div>
 </section>
